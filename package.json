@@ -5,6 +5,7 @@
   "main": "src/index.js",
   "scripts": {
     "start": "node src/index.js",
+    "start:railway": "npm install --omit=dev --no-audit --no-fund && node -e \"require.resolve('discord.js')\" && npm start",
     "dev": "node --watch src/index.js",
     "deploy": "node src/deploy-commands.js",
     "db:init": "node src/database/init.js"
