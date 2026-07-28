@@ -6,7 +6,7 @@ module.exports = {
   async execute(interaction) {
     const client = interaction.client;
     const embed = new EmbedBuilder()
-      .setColor(config.colors.primary)
+      .setColor(config.colors.embed)
       .setTitle(client.user.tag)
       .setThumbnail(client.user.displayAvatarURL())
       .addFields(

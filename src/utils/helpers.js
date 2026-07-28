@@ -3,7 +3,7 @@ const config = require('../config');
 
 function createEmbed({ title, description, color = config.colors.primary, fields = [], footer, thumbnail, image }) {
   const embed = new EmbedBuilder()
-    .setColor(color)
+    .setColor(config.colors.embed)
     .setTitle(title || null)
     .setDescription(description || null)
     .setTimestamp();

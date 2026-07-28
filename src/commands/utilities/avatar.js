@@ -8,7 +8,7 @@ module.exports = {
   async execute(interaction) {
     const user = interaction.options.getUser('membre') || interaction.user;
     const embed = new EmbedBuilder()
-      .setColor(config.colors.primary)
+      .setColor(config.colors.embed)
       .setTitle(`Avatar de ${user.username}`)
       .setImage(user.displayAvatarURL({ size: 4096, extension: 'png' }));
     await interaction.reply({ embeds: [embed] });

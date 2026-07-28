@@ -13,6 +13,7 @@ function loadCommands(client) {
     for (const file of files) {
       const command = require(path.join(categoryPath, file));
       if (command.data && command.execute) {
+        command.category = category;
         client.commands.set(command.data.name, command);
       }
     }

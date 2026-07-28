@@ -9,7 +9,7 @@ async function sendLog(guild, type, description) {
   const channel = guild.channels.cache.get(g.log_channel);
   if (!channel || !channel.isTextBased()) return;
   const embed = new EmbedBuilder()
-    .setColor(config.colors.info)
+    .setColor(config.colors.embed)
     .setTitle(`Log : ${type}`)
     .setDescription(description)
     .setTimestamp();
@@ -23,7 +23,7 @@ async function sendModLog(guild, type, moderator, target, reason) {
   const channel = guild.channels.cache.get(g.modlog_channel);
   if (!channel || !channel.isTextBased()) return;
   const embed = new EmbedBuilder()
-    .setColor(config.colors.danger)
+    .setColor(config.colors.embed)
     .setTitle(`ModLog : ${type}`)
     .addFields(
       { name: 'Modérateur', value: moderator ? `<@${moderator.id}>` : 'Inconnu', inline: true },

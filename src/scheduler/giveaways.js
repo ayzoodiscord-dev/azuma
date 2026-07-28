@@ -21,7 +21,7 @@ function start(client) {
       }
       giveaways.end(g.id);
       const embed = new EmbedBuilder()
-        .setColor(config.colors.success)
+        .setColor(config.colors.embed)
         .setTitle('🎉 Giveaway terminé')
         .setDescription(`Prix : **${g.prize}**\nGagnants : ${winners.length ? winners.map(id => `<@${id}>`).join(', ') : 'Aucun participant'}`);
       if (msg) await msg.edit({ embeds: [embed], components: [] }).catch(() => {});

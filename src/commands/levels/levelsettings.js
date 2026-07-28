@@ -8,7 +8,7 @@ module.exports = {
   async execute(interaction) {
     const g = guilds.getOrCreate(interaction.guild.id);
     const embed = new EmbedBuilder()
-      .setColor(config.colors.primary)
+      .setColor(config.colors.embed)
       .setTitle('Paramètres de niveaux')
       .addFields(
         { name: 'Activé', value: g.level_enabled ? 'Oui' : 'Non', inline: true },

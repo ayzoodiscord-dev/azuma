@@ -4,7 +4,7 @@ Bot Node.js avec commandes slash, modération, configuration, jeux, utilitaires,
 
 ## Fonctionnalités
 
-- **82 commandes slash** réparties en 7 catégories
+- **89 commandes slash** réparties en 7 catégories
 - **Modération** : ban, kick, timeout, mute, warn, purge, slowmode, lock, etc.
 - **Configuration** : bienvenue/aurevoir, logs, modlogs, niveaux, autorole, muterole
 - **Jeux** : 8ball, pierre-feuille-ciseaux, morpion, puissance 4, pendu, wordle, démineur, roulette, etc.
@@ -56,4 +56,4 @@ npm run deploy
 
 ## Commandes
 
-82 commandes slash. Utilise `/help` pour voir la liste complète.
+89 commandes slash. Utilise `/help` pour voir la liste complète.

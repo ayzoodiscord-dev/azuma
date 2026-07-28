@@ -8,7 +8,7 @@ module.exports = {
   async execute(interaction) {
     const member = interaction.options.getMember('membre') || interaction.member;
     const embed = new EmbedBuilder()
-      .setColor(config.colors.primary)
+      .setColor(config.colors.embed)
       .setTitle(member.user.tag)
       .setThumbnail(member.user.displayAvatarURL({ dynamic: true }))
       .addFields(

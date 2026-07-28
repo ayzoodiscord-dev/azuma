@@ -10,7 +10,7 @@ module.exports = {
     const fetched = await user.fetch();
     const banner = fetched.bannerURL({ size: 4096, extension: 'png' });
     if (!banner) return interaction.reply({ content: 'Cet utilisateur n\'a pas de bannière.', ephemeral: true });
-    const embed = new EmbedBuilder().setColor(config.colors.primary).setTitle(`Bannière de ${user.username}`).setImage(banner);
+    const embed = new EmbedBuilder().setColor(config.colors.embed).setTitle(`Bannière de ${user.username}`).setImage(banner);
     await interaction.reply({ embeds: [embed] });
   },
 };

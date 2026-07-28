@@ -8,7 +8,7 @@ module.exports = {
   async execute(interaction) {
     const channel = interaction.options.getChannel('salon') || interaction.channel;
     const embed = new EmbedBuilder()
-      .setColor(config.colors.primary)
+      .setColor(config.colors.embed)
       .setTitle(channel.name)
       .addFields(
         { name: 'ID', value: channel.id, inline: true },

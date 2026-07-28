@@ -10,7 +10,7 @@ module.exports = {
     const target = interaction.options.getMember('membre') || interaction.member;
     const u = users.getOrCreate(target.id, interaction.guild.id);
     const embed = new EmbedBuilder()
-      .setColor(config.colors.primary)
+      .setColor(config.colors.embed)
       .setTitle(`Portefeuille de ${target.user.username}`)
       .addFields(
         { name: 'Liquide', value: `${u.balance}€`, inline: true },

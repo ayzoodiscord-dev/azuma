@@ -6,7 +6,7 @@ module.exports = {
   async execute(interaction) {
     const guild = interaction.guild;
     const embed = new EmbedBuilder()
-      .setColor(config.colors.primary)
+      .setColor(config.colors.embed)
       .setTitle(guild.name)
       .setThumbnail(guild.iconURL({ dynamic: true }))
       .addFields(

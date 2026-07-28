@@ -14,7 +14,7 @@ module.exports = {
     const rows = warnings.get(interaction.guild.id, member.id);
     if (!rows.length) return interaction.reply({ embeds: [errorEmbed('Aucun avertissement.')], ephemeral: true });
     const embed = new EmbedBuilder()
-      .setColor(config.colors.warning)
+      .setColor(config.colors.embed)
       .setTitle(`Avertissements de ${member.user.tag}`)
       .setDescription(rows.map((w, i) => `**#${i + 1}** • <@${w.moderator_id}> • ${w.reason} • <t:${w.created_at}:R>`).join('\n'));
     await interaction.reply({ embeds: [embed] });

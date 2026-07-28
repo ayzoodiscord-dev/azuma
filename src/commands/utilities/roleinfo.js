@@ -8,7 +8,7 @@ module.exports = {
   async execute(interaction) {
     const role = interaction.options.getRole('role');
     const embed = new EmbedBuilder()
-      .setColor(role.color || config.colors.primary)
+      .setColor(config.colors.embed)
       .setTitle(role.name)
       .addFields(
         { name: 'ID', value: role.id, inline: true },

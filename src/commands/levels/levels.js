@@ -12,7 +12,7 @@ module.exports = {
     const u = users.getOrCreate(target.id, interaction.guild.id);
     const needed = xpForLevel(u.level + 1);
     const embed = new EmbedBuilder()
-      .setColor(config.colors.primary)
+      .setColor(config.colors.embed)
       .setTitle(`Niveau de ${target.user.username}`)
       .addFields(
         { name: 'Niveau', value: `${u.level}`, inline: true },
